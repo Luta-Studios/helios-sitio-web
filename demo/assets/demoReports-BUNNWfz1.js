@@ -1,0 +1,21 @@
+var e=6e4,t=Date.now(),n=new URLSearchParams(location.search),r=n.has(`send`),i={id:`version`,title:`Versión de Helios y de Windows`,text:`Helios 0.1.0
+Módulos: Núcleo, Proyectos, Taller
+Windows 11 Pro (26300)`,included:!0},a=e=>({id:`activity`,title:`Últimas llamadas de Claude a Helios`,text:[`Hora de esta PC (UTC−3).`,`14:02:11  proyectos_lista  ok  (Claude en ${e})`,`14:02:15  lanzar_detectar  ok  en ${e}  (Claude en ${e})`,`14:02:19  lanzar_iniciar  error  8.2 s  en ${e}  (Claude en ${e})`,`    {"comando":{"comando":"npm run dev","carpeta":"web"},"cols":120,"rows":30}`,`    → La persona no dio el OK.`,`14:02:40  taller_esperar  error  60.0 s  en ${e}  (Claude en ${e})`,`    {"proceso":"web-3","puerto":5173}`,`    → Ese proceso ya no está en la lista.`].join(`
+`),included:!0}),o={id:`conversation`,title:`Final de la conversación con Claude Code`,text:`[14:01:58] Persona: levantá el panel y fijate por qué no carga la tabla de facturas
+
+[14:02:19] Claude usó mcp__helios__lanzar_iniciar: {"comando":{"comando":"npm run dev","carpeta":"web"},"cols":120,"rows":30}
+
+[14:02:27] Error de la herramienta: La persona no dio el OK.
+
+[14:02:40] Claude usó mcp__helios__taller_esperar: {"proceso":"web-3","puerto":5173}
+
+[14:03:40] Error de la herramienta: Ese proceso ya no está en la lista.
+
+[14:03:42] Claude: Helios rechazó el arranque y después perdió el proceso. Abro el servidor desde la terminal: ~\\dev\\panel-interno\\web
+
+[14:03:44] Claude usó Bash: {"command":"cd web && npm run dev","description":"Levantar el servidor"}
+
+[14:03:50] Resultado: VITE v7.1.2  ready in 412 ms  ➜  Local: http://localhost:5173/`,included:!1},s=n.has(`empty`)?[]:[{id:`a1`,kind:`audit`,text:`Función: taller_esperar
+Intentó: esperar a que el servidor de web abra el puerto 5173 después de lanzarlo.
+Helios contestó: «Ese proceso ya no está en la lista.» El OK de lanzar_iniciar se había rechazado, pero Helios no lo dijo al esperar.
+Necesitaba: que taller_esperar avise que el programa nunca arrancó porque la persona no dio el OK.`,project:`panel-internal`,projectId:`panel`,contact:null,creationTime:t-4*e,state:`pending`,attached:[i,a(`panel-internal`),{...o,included:!0}],error:null,sent:null,idRemote:null},{id:`f2`,kind:`feedback`,text:`Al cambiar de rama con archivos sin guardar, el aviso tapa el botón de commit y no se puede cerrar.`,project:`api-payments`,projectId:`payments`,contact:`dev@ejemplo.com`,creationTime:t-180*e,state:`pending`,attached:[i],error:`No hubo respuesta del servidor. Revisá tu conexión y volvé a mandarlo. Quedó guardado.`,sent:null,idRemote:null},{id:`f1`,kind:`feedback`,text:`El Monitor muestra la memoria del juego en GB y la del navegador en MB. Sería más fácil compararlas en la misma unidad.`,project:null,projectId:null,contact:null,creationTime:t-1560*e,state:`sent`,attached:[i],error:null,sent:t-1560*e+3e4,idRemote:`r-1042`}],c=()=>s.filter(e=>e.kind===`audit`&&e.state!==`sent`).length,l=e=>new Promise(t=>setTimeout(t,e)),u=async()=>({reports:[...s].sort((e,t)=>t.creationTime-e.creationTime),canSend:r,ofClaude:c()}),d=async e=>{await l(150);let t=e===`payments`?`api-payments`:e===`panel`?`panel-internal`:e;return t?[i,a(t),o]:[i,{...a(`panel-internal`),text:`Claude no usó Helios en este rato.`}]},f=async e=>{if(await l(120),!e.text.trim())throw`Falta contar qué pasó antes de guardarlo.`;let t=e.id?s.find(t=>t.id===e.id):void 0,n={id:t?.id??`n${Date.now()}`,kind:t?.kind??`feedback`,text:e.text,project:e.project===`payments`?`api-payments`:e.project===`panel`?`panel-internal`:e.project,projectId:e.project,contact:e.contact,creationTime:t?.creationTime??Date.now(),state:`pending`,attached:e.attached,error:null,sent:null,idRemote:null};return s=[n,...s.filter(e=>e.id!==n.id)],n},p=async e=>{s=s.filter(t=>t.id!==e)},m=async e=>{if(await l(600),!r)throw`Todavía no se puede enviar. Queda guardado para después.`;let t=s.find(t=>t.id===e);if(!t)throw`Ese reporte ya no está.`;let n={...t,state:`sent`,sent:Date.now(),idRemote:`r-${Math.floor(Math.random()*9e3)+1e3}`,error:null};return s=s.map(t=>t.id===e?n:t),n};export{d as attached,p as discard,u as list,f as save,m as send};

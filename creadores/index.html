@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es-AR" class="con-movimiento">
+  <head>
+    <meta http-equiv="Content-Security-Policy" content="script-src 'self'; object-src 'none'; base-uri 'self'; worker-src 'self'" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="El kit para crear módulos de Helios en TypeScript o Rust. El primer módulo, las pruebas, los permisos y la publicación en la tienda." />
+    <meta name="theme-color" content="#0b0b0c" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Crear módulos | Helios</title>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Helios" />
+    <meta property="og:locale" content="es_AR" />
+    <meta property="og:title" content="Crear módulos | Helios" />
+    <meta property="og:description" content="El kit para crear módulos de Helios en TypeScript o Rust. El primer módulo, las pruebas, los permisos y la publicación en la tienda." />
+    <meta property="og:url" content="https://helios.lutastudios.com/creadores/" />
+    <link rel="canonical" href="https://helios.lutastudios.com/creadores/" />
+    <link rel="alternate" hreflang="es" href="https://helios.lutastudios.com/creadores/" />
+    <link rel="alternate" hreflang="en" href="https://helios.lutastudios.com/en/creators/" />
+    <link rel="alternate" hreflang="x-default" href="https://helios.lutastudios.com/creadores/" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:image" content="https://helios.lutastudios.com/og-es.png" />
+    <meta property="og:image:alt" content="Crear módulos | Helios" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Crear módulos | Helios" />
+    <meta name="twitter:description" content="El kit para crear módulos de Helios en TypeScript o Rust. El primer módulo, las pruebas, los permisos y la publicación en la tienda." />
+    <meta name="twitter:image" content="https://helios.lutastudios.com/og-es.png" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Helios","item":"https://helios.lutastudios.com/"},{"@type":"ListItem","position":2,"name":"Crear módulos","item":"https://helios.lutastudios.com/creadores/"}]}</script>
+    <script type="module" crossorigin src="/assets/index-BDFRCP_V.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-mZXjLkQQ.css">
+  <noscript><style>.con-movimiento [data-aparece]{opacity:1!important;transform:none!important}</style></noscript>
+  </head>
+  <body>
+    <div id="root"><div class="sitio"><canvas class="fondo" aria-hidden="true" width="1280" height="860" data-listo=""></canvas><a class="saltar" href="#contenido">Ir al contenido</a><header class="cabecera"><div class="contenedor cabecera__fila"><a class="cabecera__marca" aria-label="Helios, inicio" href="/" data-discover="true"><img alt="" width="28" height="28" src="/helios.svg"><span>Helios</span></a><button type="button" class="cabecera__boton" aria-expanded="false" aria-controls="menu">Menú</button><nav id="menu" class="cabecera__menu" aria-label="Principal"><a href="/#modulos" data-discover="true">Módulos</a><a class="" href="/tienda" data-discover="true">Tienda</a><a class="" href="/precios" data-discover="true">Precios</a><a class="" href="/cuenta" data-discover="true">Cuenta</a><a lang="en" hreflang="en" href="/en/creators" data-discover="true">English</a><a class="boton boton--chico" href="/descargar" data-discover="true">Descargar</a></nav></div></header><main id="contenido"><article class="contenedor pagina creadores" aria-labelledby="creadores-h1"><div class="cabeza-pagina"><h1 id="creadores-h1">Crear módulos</h1><p>Un módulo suma funciones para los agentes y una pantalla propia dentro de Helios. Se escribe en TypeScript o en Rust con el kit para creadores, de licencia MIT.</p><p class="creadores__aviso">El kit se publica en npm y en GitHub con el lanzamiento. Para probarlo antes, se escribe a <a href="mailto:info@lutastudios.com">info@lutastudios.com</a>.</p></div><div class="creadores__cuerpo"><nav class="creadores__indice" aria-labelledby="creadores-indice"><h2 id="creadores-indice">En esta página</h2><ol><li><a href="/creadores/#primer-modulo" data-discover="true">Primer módulo</a></li><li><a href="/creadores/#kit" data-discover="true">Con el kit</a></li><li><a href="/creadores/#permisos" data-discover="true">Permisos</a></li><li><a href="/creadores/#publicar" data-discover="true">Publicar</a></li></ol></nav><div class="creadores__texto"><section id="primer-modulo" aria-labelledby="primer-modulo-titulo"><h2 id="primer-modulo-titulo">Primer módulo</h2><p>Hace falta Helios instalado y abierto y Node.js 22.18 o más nuevo. Para Rust, además, Rust 1.87 o más nuevo.</p><ol class="creadores__pasos"><li><p>Crear el proyecto. El kit pregunta el lenguaje, el id (<code>creador.nombre</code>), el prefijo de las funciones en inglés y en castellano, y el nombre.</p><pre class="codigo" tabindex="0"><code>npx @lutastudios/helios-kit new</code></pre></li><li><p>Abrirlo en Helios. <code>npm run dev</code> arma el módulo y lo instala en la carpeta de desarrollo de Helios. Aparece en el riel. El agente ya puede usar sus funciones en el proyecto.</p><pre class="codigo" tabindex="0"><code>cd notas
+npm run dev</code></pre></li><li><p>Cambiar y guardar. Cada cambio vuelve a armar el módulo en menos de un segundo. Helios recarga su pantalla.</p></li></ol><pre class="codigo" tabindex="0"><code>notas/
+  src/module.ts   las funciones y el módulo
+  view/           la pantalla
+  test/           pruebas sin Helios
+  icon.svg        el ícono del riel, de 16 x 16</code></pre></section><section id="kit" aria-labelledby="kit-titulo"><h2 id="kit-titulo">Con el kit</h2><h3>Funciones</h3><p>Cada función tiene su nombre para los agentes, su riesgo, un título en los dos idiomas y los datos que recibe. Helios valida los datos antes de correrla. Un error llega a la persona tal cual.</p><pre class="codigo" tabindex="0"><code>const add = defineFunction({
+  name: "notes_add",
+  nameEs: "notas_sumar",
+  risk: "changes",
+  title: { es: "Sumar una nota al proyecto", en: "Add a note to the project" },
+  description: "Saves a short note for the project.",
+  input: s.object({ text: s.string({ minLength: 1, maxLength: 500 }) }),
+  async run({ text }, ctx) {
+    ctx.toView({ kind: "notes" });   // avisa a la pantalla
+    return { text };
+  },
+});</code></pre><dl class="creadores__campos"><div><dt><code>reads</code></dt><dd>Solo lee el proyecto, sus datos o la red.</dd></div><div><dt><code>changes</code></dt><dd>Cambia algo que se puede deshacer.</dd></div><div><dt><code>dangerous</code></dt><dd>Borra, publica, manda algo afuera o corre código. Helios pide el OK de la persona antes de cada llamada de un agente.</dd></div></dl><p>Ante la duda, el riesgo más alto.</p><h3>Pantalla</h3><p>La pantalla es una página común dentro de Helios. Con las clases de Helios toma sus colores en claro y en oscuro. No tiene red ni scripts en línea. Solo llama a las funciones de su módulo.</p><pre class="codigo" tabindex="0"><code>const notes = await helios.call("notes_list", { id: helios.project });
+helios.on((e) =&gt; {
+  if (e.kind === "project") show(e.id);   // la persona eligió otro proyecto
+});</code></pre><h3>Comandos</h3><dl class="creadores__campos"><div><dt><code>npm run dev</code></dt><dd>Instala el módulo en Helios y lo vuelve a armar con cada cambio.</dd></div><div><dt><code>npm test</code></dt><dd>Prueba las funciones sin Helios, por el mismo canal que usa Helios.</dd></div><div><dt><code>npm run check</code></dt><dd>Revisa la versión final con las reglas de Helios. Cada problema dice qué hacer.</dd></div><div><dt><code>npm run pack</code></dt><dd>Arma el paquete para la tienda.</dd></div></dl></section><section id="permisos" aria-labelledby="permisos-titulo"><h2 id="permisos-titulo">Permisos</h2><p>Cada módulo corre en una caja que le da solo lo que declara. La tienda muestra los permisos antes de obtener el módulo. La persona los aprueba al instalarlo. Una versión que pide más espera un nuevo OK.</p><pre class="codigo" tabindex="0"><code>permissions: {
+  folders: ["project", "chosen/texturas:read"],
+  network: ["https://api.github.com"],
+  programs: ["git", "blender"],
+},</code></pre><dl class="creadores__campos"><div><dt><code>folders</code></dt><dd>El proyecto, una carpeta del proyecto o una carpeta que elige la persona (<code>chosen/&lt;nombre&gt;</code>), como la salida de los renders. Con <code>:read</code>, solo para leer.</dd></div><div><dt><code>network</code></dt><dd>Direcciones de internet o de la red local. Sin ninguna, el módulo no tiene red.</dd></div><div><dt><code>programs</code></dt><dd>Programas de la PC, por su nombre. Helios los encuentra y le abre a la caja su carpeta de instalación.</dd></div></dl><p>Sin declarar nada, el módulo tiene su propia carpeta y una carpeta para sus datos.</p><h3>Acceso completo</h3><p>Hay cosas que la caja no puede dar, como un servicio de la propia PC (<code>localhost</code>) o Python instalado por un administrador. Al cargar el módulo, Helios avisa qué no va a funcionar y qué hacer.</p><p>Para esos casos, el módulo pide acceso completo con <code>permissions.full</code> y un motivo en castellano y en inglés. Corre entonces como un programa instalado, sin caja.</p><pre class="codigo" tabindex="0"><code>permissions: {
+  full: true,
+  fullReason: {
+    es: "Prueba el servidor de desarrollo del proyecto en esta PC (localhost).",
+    en: "It tests the development server of the project on this PC (localhost).",
+  },
+},</code></pre><ul><li>En la PC de quien lo desarrolla, corre después de aprobarlo.</li><li>En la tienda sale solo con la aprobación de Luta Studios, versión por versión. Su tarjeta dice «Usa toda la PC», con el motivo.</li><li>Un módulo que no lo pide se publica sin esa revisión.</li></ul></section><section id="publicar" aria-labelledby="publicar-titulo"><h2 id="publicar-titulo">Publicar</h2><p><code>npm run pack</code> arma la versión final, la revisa y deja el paquete en <code>dist/</code>. Cada sistema lleva su paquete. El de Windows se arma en Windows y el de Linux en Linux.</p><pre class="codigo" tabindex="0"><code>npm run pack
+# dist/ana.notas-0.1.0-windows.zip</code></pre><dl class="creadores__campos"><div><dt>Versión</dt><dd>La de <code>package.json</code> o <code>Cargo.toml</code>. Cada cambio publicado sube la versión.</dd></div><div><dt>Límites</dt><dd>Hasta 256 MB el paquete, 1 GB descomprimido y 20 000 archivos.</dd></div><div><dt>Precio</dt><dd>Gratis. La venta de módulos llega más adelante.</dd></div><div><dt>Licencia</dt><dd>El módulo es de quien lo crea, que elige su licencia.</dd></div></dl><p>Los módulos de la tienda se obtienen desde Helios, con cualquier plan.</p><p class="creadores__aviso">La subida de módulos se abre con el lanzamiento. Para publicar uno antes, se escribe a <a href="mailto:info@lutastudios.com">info@lutastudios.com</a>.</p></section></div></div></article></main><footer class="pie"><div class="contenedor pie__rejilla"><div class="pie__marca"><a class="cabecera__marca" aria-label="Helios, inicio" href="/" data-discover="true"><img alt="" width="28" height="28" src="/helios.svg"><span>Helios</span></a><p>Helios es de Luta Studios.</p><p><a href="mailto:info@lutastudios.com">info@lutastudios.com</a></p></div><nav aria-label="Producto"><h2>Producto</h2><ul><li><a href="/#modulos" data-discover="true">Módulos</a></li><li><a href="/tienda" data-discover="true">Tienda</a></li><li><a href="/creadores" data-discover="true">Crear módulos</a></li><li><a href="/precios" data-discover="true">Precios</a></li><li><a href="/cuenta" data-discover="true">Cuenta</a></li><li><a href="/descargar" data-discover="true">Descargar</a></li></ul></nav><nav aria-label="Legales"><h2>Legales</h2><ul><li><a href="/terminos" data-discover="true">Términos</a></li><li><a href="/privacidad" data-discover="true">Privacidad</a></li><li><a href="/reembolsos" data-discover="true">Reembolsos</a></li><li><a href="/licencias" data-discover="true">Licencias</a></li><li><a href="/seguridad" data-discover="true">Seguridad</a></li><li><a href="/descargar#firma" data-discover="true">Firma de código</a></li></ul></nav></div><div class="contenedor pie__fila"><p>© 2026 Luta Studios</p><p>Powered by <a href="https://lutastudios.com/" target="_blank" rel="noreferrer">Luta Studios</a></p></div></footer></div><div class="avisos" role="status" aria-live="polite"></div></div>
+  </body>
+</html>
