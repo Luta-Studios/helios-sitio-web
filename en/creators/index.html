@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en" class="con-movimiento">
+  <head>
+    <meta http-equiv="Content-Security-Policy" content="script-src 'self'; object-src 'none'; base-uri 'self'; worker-src 'self'" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="The kit for building Helios modules in TypeScript or Rust. Your first module, testing, permissions and publishing to the store." />
+    <meta name="theme-color" content="#0b0b0c" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <title>Build modules | Helios</title>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Helios" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="Build modules | Helios" />
+    <meta property="og:description" content="The kit for building Helios modules in TypeScript or Rust. Your first module, testing, permissions and publishing to the store." />
+    <meta property="og:url" content="https://helios.lutastudios.com/en/creators/" />
+    <link rel="canonical" href="https://helios.lutastudios.com/en/creators/" />
+    <link rel="alternate" hreflang="en" href="https://helios.lutastudios.com/en/creators/" />
+    <link rel="alternate" hreflang="es" href="https://helios.lutastudios.com/creadores/" />
+    <link rel="alternate" hreflang="x-default" href="https://helios.lutastudios.com/en/creators/" />
+    <meta property="og:locale:alternate" content="es_AR" />
+    <meta property="og:image" content="https://helios.lutastudios.com/og-en.png?v=2" />
+    <meta property="og:image:alt" content="Build modules | Helios" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Build modules | Helios" />
+    <meta name="twitter:description" content="The kit for building Helios modules in TypeScript or Rust. Your first module, testing, permissions and publishing to the store." />
+    <meta name="twitter:image" content="https://helios.lutastudios.com/og-en.png?v=2" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Helios","item":"https://helios.lutastudios.com/en/"},{"@type":"ListItem","position":2,"name":"Build modules","item":"https://helios.lutastudios.com/en/creators/"}]}</script>
+    <script type="module" crossorigin src="/assets/index-BQLwqUSL.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-Cnz_LU8H.css">
+  <noscript><style>.con-movimiento [data-aparece]{opacity:1!important;transform:none!important}</style></noscript>
+  </head>
+  <body>
+    <div id="root"><div class="sitio"><canvas class="fondo" aria-hidden="true" width="1280" height="860" data-listo=""></canvas><a class="saltar" href="#contenido">Skip to content</a><header class="cabecera"><div class="contenedor cabecera__fila"><a class="cabecera__marca" aria-label="Helios, home" href="/en" data-discover="true"><img alt="" width="28" height="28" src="/helios.svg"><span>Helios</span></a><button type="button" class="cabecera__boton" aria-expanded="false" aria-controls="menu">Menu</button><nav id="menu" class="cabecera__menu" aria-label="Main"><a href="/en#modulos" data-discover="true">Modules</a><a class="" href="/en/store" data-discover="true">Store</a><a class="" href="/en/pricing" data-discover="true">Pricing</a><a class="" href="/en/account" data-discover="true">Account</a><a lang="es" hreflang="es" href="/creadores" data-discover="true">Español</a><a class="boton boton--chico" href="/en/download" data-discover="true">Download</a></nav></div></header><main id="contenido"><article class="contenedor pagina creadores" aria-labelledby="creadores-h1"><div class="cabeza-pagina"><h1 id="creadores-h1">Build modules</h1><p>A module adds functions for the agents and a screen of its own inside Helios. You write it in TypeScript or Rust with the creator kit, which is MIT licensed.</p><p class="creadores__aviso">The kit goes out on npm and GitHub with the launch. To try it earlier, write to <a href="mailto:info@lutastudios.com">info@lutastudios.com</a>.</p></div><div class="creadores__cuerpo"><nav class="creadores__indice" aria-labelledby="creadores-indice"><h2 id="creadores-indice">On this page</h2><ol><li><a href="/en/creators/#first-module" data-discover="true">Your first module</a></li><li><a href="/en/creators/#kit" data-discover="true">Working with the kit</a></li><li><a href="/en/creators/#permissions" data-discover="true">Permissions</a></li><li><a href="/en/creators/#publishing" data-discover="true">Publishing</a></li></ol></nav><div class="creadores__texto"><section id="first-module" aria-labelledby="first-module-titulo"><h2 id="first-module-titulo">Your first module</h2><p>You need Helios installed and open, and Node.js 22.18 or newer. For Rust, also Rust 1.87 or newer.</p><ol class="creadores__pasos"><li><p>Create the project. The kit asks for the language, the id (<code>creator.name</code>), the function prefix in English and Spanish, and the name.</p><pre class="codigo" tabindex="0"><code>npx @lutastudios/helios-kit new</code></pre></li><li><p>Open it in Helios. <code>npm run dev</code> builds the module and installs it in Helios's development folder. It shows up in the rail. The agent can use its functions in the project right away.</p><pre class="codigo" tabindex="0"><code>cd notes
+npm run dev</code></pre></li><li><p>Change and save. Each change rebuilds the module in under a second. Helios reloads its screen.</p></li></ol><pre class="codigo" tabindex="0"><code>notes/
+  src/module.ts   the functions and the module
+  view/           the screen
+  test/           tests without Helios
+  icon.svg        the rail icon, 16 x 16</code></pre></section><section id="kit" aria-labelledby="kit-titulo"><h2 id="kit-titulo">Working with the kit</h2><h3>Functions</h3><p>Each function has a name for the agents, a risk, a title in both languages and the input it takes. Helios validates the input before running it. Errors reach the person as written.</p><pre class="codigo" tabindex="0"><code>const add = defineFunction({
+  name: "notes_add",
+  nameEs: "notas_sumar",
+  risk: "changes",
+  title: { es: "Sumar una nota al proyecto", en: "Add a note to the project" },
+  description: "Saves a short note for the project.",
+  input: s.object({ text: s.string({ minLength: 1, maxLength: 500 }) }),
+  async run({ text }, ctx) {
+    ctx.toView({ kind: "notes" });   // tells the screen
+    return { text };
+  },
+});</code></pre><dl class="creadores__campos"><div><dt><code>reads</code></dt><dd>Only reads the project, its data or the network.</dd></div><div><dt><code>changes</code></dt><dd>Changes something that can be undone.</dd></div><div><dt><code>dangerous</code></dt><dd>Deletes, publishes, sends something out or runs code. Helios asks for the person's OK before each call from an agent.</dd></div></dl><p>When in doubt, pick the higher risk.</p><h3>Screen</h3><p>The screen is a plain web page inside Helios. With Helios's classes it picks up its colors in light and dark mode. It has no network and no inline scripts. It can only call its own module's functions.</p><pre class="codigo" tabindex="0"><code>const notes = await helios.call("notes_list", { id: helios.project });
+helios.on((e) =&gt; {
+  if (e.kind === "project") show(e.id);   // the person picked another project
+});</code></pre><h3>Commands</h3><dl class="creadores__campos"><div><dt><code>npm run dev</code></dt><dd>Installs the module in Helios and rebuilds it on every change.</dd></div><div><dt><code>npm test</code></dt><dd>Tests the functions without Helios, over the same channel Helios uses.</dd></div><div><dt><code>npm run check</code></dt><dd>Checks the release build against Helios's rules. Each problem says what to do.</dd></div><div><dt><code>npm run pack</code></dt><dd>Builds the store package.</dd></div></dl></section><section id="permissions" aria-labelledby="permissions-titulo"><h2 id="permissions-titulo">Permissions</h2><p>Each module runs in a box that gives it only what it declares. The store shows the permissions before the module is added. The person approves them on install. A version that asks for more waits for a new OK.</p><pre class="codigo" tabindex="0"><code>permissions: {
+  folders: ["project", "chosen/textures:read"],
+  network: ["https://api.github.com"],
+  programs: ["git", "blender"],
+},</code></pre><dl class="creadores__campos"><div><dt><code>folders</code></dt><dd>The project, a folder inside it, or a folder the person picks (<code>chosen/&lt;name&gt;</code>), such as a render output folder. Add <code>:read</code> for read only.</dd></div><div><dt><code>network</code></dt><dd>Addresses on the internet or the local network. With none, the module has no network.</dd></div><div><dt><code>programs</code></dt><dd>Programs on the PC, by name. Helios finds them and opens their install folder to the box.</dd></div></dl><p>Without declaring anything, the module has its own folder and a folder for its data.</p><h3>Full access</h3><p>Some things the box can't give, such as a service on the same PC (<code>localhost</code>) or Python installed by an administrator. When the module loads, Helios says what won't work and what to do.</p><p>For those cases, the module asks for full access with <code>permissions.full</code> and a reason in Spanish and English. It then runs like an installed program, without the box.</p><pre class="codigo" tabindex="0"><code>permissions: {
+  full: true,
+  fullReason: {
+    es: "Prueba el servidor de desarrollo del proyecto en esta PC (localhost).",
+    en: "It tests the development server of the project on this PC (localhost).",
+  },
+},</code></pre><ul><li>On your own PC, while you develop it, it runs once you approve it.</li><li>In the store it goes out only with Luta Studios approval, version by version. Its card says «Uses the whole PC», with the reason.</li><li>A module that does not ask for it is published without that review.</li></ul></section><section id="publishing" aria-labelledby="publishing-titulo"><h2 id="publishing-titulo">Publishing</h2><p><code>npm run pack</code> builds the release, checks it and leaves the package in <code>dist/</code>. Each operating system gets its own package. Build the Windows one on Windows and the Linux one on Linux.</p><pre class="codigo" tabindex="0"><code>npm run pack
+# dist/ana.notes-0.1.0-windows.zip</code></pre><dl class="creadores__campos"><div><dt>Version</dt><dd>The one in <code>package.json</code> or <code>Cargo.toml</code>. Every published change bumps it.</dd></div><div><dt>Limits</dt><dd>Up to 256 MB per package, 1 GB unpacked and 20,000 files.</dd></div><div><dt>Price</dt><dd>Free. Selling modules comes later.</dd></div><div><dt>License</dt><dd>The module belongs to its creator, who picks its license.</dd></div></dl><p>Store modules are added from Helios, on any plan.</p><p class="creadores__aviso">Module uploads open with the launch. To publish one earlier, write to <a href="mailto:info@lutastudios.com">info@lutastudios.com</a>.</p></section></div></div></article></main><footer class="pie"><div class="contenedor pie__rejilla"><div class="pie__marca"><a class="cabecera__marca" aria-label="Helios, home" href="/en" data-discover="true"><img alt="" width="28" height="28" src="/helios.svg"><span>Helios</span></a><p>Helios is made by Luta Studios.</p><p><a href="mailto:info@lutastudios.com">info@lutastudios.com</a></p></div><nav aria-label="Product"><h2>Product</h2><ul><li><a href="/en#modulos" data-discover="true">Modules</a></li><li><a href="/en/store" data-discover="true">Store</a></li><li><a href="/en/creators" data-discover="true">Build modules</a></li><li><a href="/en/pricing" data-discover="true">Pricing</a></li><li><a href="/en/account" data-discover="true">Account</a></li><li><a href="/en/download" data-discover="true">Download</a></li></ul></nav><nav aria-label="Legal"><h2>Legal</h2><ul><li><a href="/en/terms" data-discover="true">Terms</a></li><li><a href="/en/privacy" data-discover="true">Privacy</a></li><li><a href="/en/refunds" data-discover="true">Refunds</a></li><li><a href="/en/licenses" data-discover="true">Licenses</a></li><li><a href="/en/security" data-discover="true">Security</a></li><li><a href="/en/download#firma" data-discover="true">Code signing policy</a></li></ul></nav></div><div class="contenedor pie__fila"><p>© 2026 Luta Studios</p><p>Powered by <a href="https://lutastudios.com/" target="_blank" rel="noreferrer">Luta Studios</a></p></div></footer></div><div class="avisos" role="status" aria-live="polite"></div></div>
+  </body>
+</html>
